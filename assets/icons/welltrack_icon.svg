@@ -1,0 +1,17 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <!-- Black background -->
+  <rect width="1024" height="1024" fill="black"/>
+  
+  <!-- Heart outline -->
+  <path d="M512 800 Q512 750 462 700 Q412 650 362 700 Q312 750 312 800 Q312 850 362 900 Q412 950 462 900 Q512 850 512 800 Z" 
+        fill="none" 
+        stroke="white" 
+        stroke-width="40"/>
+  
+  <!-- Pulse/ECG line inside heart -->
+  <path d="M350 750 L450 650 L512 750 L600 550 L700 750" 
+        stroke="white" 
+        stroke-width="30" 
+        stroke-linecap="round" 
+        fill="none"/>
+</svg>
